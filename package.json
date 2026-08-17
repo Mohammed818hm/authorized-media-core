@@ -1,0 +1,28 @@
+{
+  "name": "@mohoai/authorized-media-core",
+  "version": "0.1.0",
+  "description": "Browser-safe parallel downloader for directly hosted media that the user is authorized to download.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src", "README.md", "CATALOG.md", "catalog.json", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "pack:check": "npm pack --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MOHOAI/authorized-media-core.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

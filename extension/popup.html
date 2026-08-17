@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تنزيل مصرح</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand-mark">↓</div>
+      <div>
+        <h1>تنزيل مصرح</h1>
+        <p>للملفات التي تملك حق تنزيلها فقط</p>
+      </div>
+    </header>
+
+    <section class="notice">
+      لا تستخرج هذه الإضافة روابط تدفق يوتيوب ولا تتجاوز حماية المنصة. استخدم رابط ملف مباشر مصرحًا به من مالكه.
+    </section>
+
+    <label for="urls">روابط الملفات، رابط في كل سطر</label>
+    <textarea id="urls" rows="4" placeholder="https://example.com/my-video.mp4"></textarea>
+    <div class="quick-actions">
+      <button id="copy-current" class="secondary" type="button">نسخ الرابط الحالي</button>
+      <button id="open-studio" class="secondary" type="button">فتح YouTube Studio</button>
+      <button id="open-takeout" class="secondary" type="button">فتح Google Takeout</button>
+    </div>
+
+    <div class="grid">
+      <label>الأجزاء لكل ملف
+        <select id="parts">
+          <option value="1">تنزيل عادي</option>
+          <option value="4" selected>4 أجزاء</option>
+          <option value="8">8 أجزاء</option>
+          <option value="16">16 جزءًا</option>
+          <option value="30">30 جزءًا</option>
+        </select>
+      </label>
+      <label>أقصى ملفات متزامنة
+        <select id="concurrency">
+          <option value="1">1</option>
+          <option value="2" selected>2</option>
+          <option value="3">3</option>
+          <option value="5">5</option>
+        </select>
+      </label>
+    </div>
+
+    <label class="consent"><input id="consent" type="checkbox"> أؤكد أن لدي حق تنزيل هذه الملفات.</label>
+    <button id="start" type="button">بدء التنزيل</button>
+    <div id="status" class="status" role="status"></div>
+    <div id="jobs" class="jobs"></div>
+
+    <section class="catalog-panel">
+      <div class="section-heading">
+        <h2>كتالوج المسارات الرسمية</h2>
+        <span id="catalog-count"></span>
+      </div>
+      <input id="catalog-search" type="search" placeholder="ابحث في APIs والمكتبات..." autocomplete="off">
+      <div class="catalog-filters">
+        <button class="filter active" data-filter="all" type="button">الكل</button>
+        <button class="filter" data-filter="download" type="button">تنزيل مصرح</button>
+        <button class="filter" data-filter="official" type="button">رسمي</button>
+      </div>
+      <div id="catalog-list" class="catalog-list"></div>
+    </section>
+
+    <footer>الإصدار 1.2.0 · معالجة محلية في المتصفح · بلا مفاتيح API داخل الحزمة</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
