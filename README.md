@@ -2,7 +2,7 @@
 
 <p align="center"><strong>منظومة مفتوحة المصدر للمصادر والملفات المصرح بها</strong><br>مكتبة JavaScript · كتالوج رسمي · إضافة Chrome محلية</p>
 
-<p align="center"><a href="https://mohammed818hm.github.io/authorized-media-core/">الصفحة الرسمية</a> · <a href="https://github.com/Mohammed818hm/authorized-media-core">المستودع</a> · <a href="downloads/authorized-media-downloader-v1.2.0.zip">تنزيل إضافة Chrome</a></p>
+<p align="center"><a href="https://github.com/Mohammed818hm/authorized-media-core/blob/main/docs/index.html">الصفحة الرسمية</a> · <a href="https://github.com/Mohammed818hm/authorized-media-core">المستودع</a> · <a href="downloads/authorized-media-downloader-v1.2.0.zip">تنزيل إضافة Chrome</a></p>
 
 مكتبة JavaScript صغيرة للمتصفح وNode.js لتنزيل **ملفات الوسائط المباشرة التي يملك المستخدم حق تنزيلها**. تستخدم طلبات HTTP Range عند دعم الخادم لذلك، وتعيد `Blob` يمكن حفظه محليًا في تطبيق المتصفح أو تمريره إلى طبقة التنزيل الخاصة بالتطبيق.
 
